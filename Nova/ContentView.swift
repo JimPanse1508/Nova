@@ -2,20 +2,14 @@
 //  ContentView.swift
 //  Nova
 //
-//  Created by jim Obereigner on 07.02.26.
+//  Einstiegspunkt der App – zeigt die Chat-Oberfläche.
 //
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        ChatView()
     }
 }
 
